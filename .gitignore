@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# PyCharm settings
+.idea/
+
+# Mac system files
+.DS_Store
+
+# Test and tool caches
+.pytest_cache/
+.coverage
+
+# Environment and secret files
+.env
+.env.*
+.streamlit/secrets.toml
