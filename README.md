@@ -154,3 +154,20 @@ infrastructure or replace protection engineering studies.
 - Incorporate electrical demand forecasting
 - Expand reliability and contingency analysis
 - Improve the dashboard and engineering reports
+
+
+## Dashboard Screenshots
+
+### Power Reliability Dashboard
+
+Simulates voltage disturbances, UPS battery
+discharge, and automatic backup generator operation.
+
+![Power Reliability Dashboard](screenshots/power_reliability.png)
+
+### Economic Dispatch Dashboard
+
+Optimizes grid purchases and on-site generation
+to minimize modeled electricity operating costs.
+
+![Economic Dispatch Dashboard](screenshots/economic_dispatch.png)
